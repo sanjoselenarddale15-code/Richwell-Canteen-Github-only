@@ -5,8 +5,8 @@ A web-based cafeteria ordering system for Richwell Colleges, Incorporated. Stude
 This repository is the **static-only** version. Everything runs in the browser. Menu, inventory, orders, students, and staff sessions are stored in the browser’s `localStorage` (no Node.js server or database required).
 
 - **Live website (Vercel):** https://richwellcanteengithubonly.vercel.app/
-- **GitHub Pages:** https://sanjoselenarddale15-code.github.io/Richwell-Canteen/
-- **Source code:** https://github.com/sanjoselenarddale15-code/Richwell-Canteen
+- **GitHub Pages:** https://sanjoselenarddale15-code.github.io/Richwell-Canteen-Github-only/
+- **Source code:** https://github.com/sanjoselenarddale15-code/Richwell-Canteen-Github-only
 
 > This version is ideal for demos, classroom presentation, and static hosting (Vercel, GitHub Pages, Netlify, etc.).  
 > Data lives in the visitor’s browser only. Clearing site data, using a different browser, or opening the site on another device starts with a fresh set of default records.
