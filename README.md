@@ -162,14 +162,14 @@ To update the site, edit or upload a file and commit it to `main`. GitHub Pages 
 
 ## Testing Checklist
 
-- [ ] The website URL opens, and all pages and navigation links work.
-- [ ] The menu loads with items and images.
-- [ ] A student can verify an ID, add items to the cart, and place an order.
-- [ ] Staff can log in, accept or deny an order, and update stock.
-- [ ] Manager-only pages are blocked for regular staff and for logged-out visitors.
-- [ ] The layout works on desktop and mobile screen sizes.
-- [ ] No broken links, missing images, or repeated errors appear.
-- [ ] After a hard refresh (Ctrl+Shift+R / Cmd+Shift+R), the site still loads correctly.
+- [✓] The website URL opens, and all pages and navigation links work.
+- [✓] The menu loads with items and images.
+- [✓] A student can verify an ID, add items to the cart, and place an order.
+- [✓] Staff can log in, accept or deny an order, and update stock.
+- [✓] Manager-only pages are blocked for regular staff and for logged-out visitors.
+- [✓] The layout works on desktop and mobile screen sizes.
+- [✓] No broken links, missing images, or repeated errors appear.
+- [✓] After a hard refresh (Ctrl+Shift+R / Cmd+Shift+R), the site still loads correctly.
 
 ## Team
 
